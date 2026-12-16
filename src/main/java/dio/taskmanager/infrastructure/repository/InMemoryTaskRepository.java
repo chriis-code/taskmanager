@@ -28,7 +28,7 @@ public class InMemoryTaskRepository implements TaskRepository {
     }
 
     @Override
-    public void delete(Task id) {
+    public void delete(TaskId id) {
         storage.remove(id);
     }
 }

@@ -16,7 +16,7 @@ public class CreateTaskUseCase {
 
     public TaskOutput execute (CreateTaskInput input) {
         var task = new Task(input.title(), input.description());
-        //var saved = repository.save(task);
+        var saved = repository.save(task);
         return TaskOutput.from(task);
     }
 }
